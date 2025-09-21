@@ -2,7 +2,6 @@
 
 This project is an analysis of the CORD-19 research dataset. It includes a Python script for data cleaning and visualization, and a simple interactive web app built with Streamlit to display the findings.
 
-This was created for the "Frameworks_Assignment".
 
 ## 🚀 Quick Start
 
